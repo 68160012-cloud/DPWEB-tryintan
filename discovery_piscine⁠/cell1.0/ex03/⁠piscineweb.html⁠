@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Piscine Web</title>
+</head>
+<body>
+
+  <!-- รูปภาพแรก: ครอบด้วยแท็ก <a> เพื่อทำให้คลิกแล้วไปที่ลิงก์ YouTube -->
+  <a href="https://www.youtube.com/watch?v=INscMGmhmX4">
+    <img src="first-image.jpg" alt="First Image">
+  </a>
+
+  <!-- รูปภาพอื่น ๆ (ถ้ามี) -->
+  <img src="second-image.jpg" alt="Second Image">
+
+</body>
+</html>
