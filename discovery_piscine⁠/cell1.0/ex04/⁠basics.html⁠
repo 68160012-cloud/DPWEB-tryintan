@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basics</title>
+  <style>
+    body {
+      background-color: pink;
+      margin: 20px;
+    }
+
+    h1 {
+      color: white;
+      text-align: center;
+      font-size: 3em;
+    }
+
+    .shops {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      text-align: center;
+    }
+
+    .shop-item img {
+      width: 220px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+
+    .footer {
+      text-align: right;
+      font-style: italic;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Online Shops ★</h1>
+
+  <div class="shops">
+    <div class="shop-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+      <a href="https://www.amazon.com">Amazon</a>
+    </div>
+
+    <div class="shop-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/EBay_logo.svg" alt="eBay">
+      <a href="https://www.ebay.com">eBay</a>
+    </div>
+  </div>
+
+  <hr>
+
+  <p class="footer">&copy; your_login 2026</p>
+
+</body>
+</html>
